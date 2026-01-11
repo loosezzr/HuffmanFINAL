@@ -1,0 +1,5 @@
+D:/ASSSignment/HuffmanCodeAPP/build/CMakeFiles/HuffmanCodeAPP.dir
+D:/ASSSignment/HuffmanCodeAPP/build/CMakeFiles/edit_cache.dir
+D:/ASSSignment/HuffmanCodeAPP/build/CMakeFiles/rebuild_cache.dir
+D:/ASSSignment/HuffmanCodeAPP/build/CMakeFiles/HuffmanCodeAPP_autogen_timestamp_deps.dir
+D:/ASSSignment/HuffmanCodeAPP/build/CMakeFiles/HuffmanCodeAPP_autogen.dir
